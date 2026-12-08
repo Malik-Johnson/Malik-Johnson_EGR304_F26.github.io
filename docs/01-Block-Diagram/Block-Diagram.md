@@ -7,6 +7,8 @@ tags:
 
 ## Overview
 The purpose of the block diagram featured below is to delineate the structure and relationship between the microcontroller, the OLED screen, and the microcontroller's sensor inputs.
+
+Featured first below was the initial planned block diagram for when it was still planned for our team to utilize an OLED screen as the actuating device; below it is the updated block diagram (with the fan motor implicitly featured, as it is connected solely to the H-Bridge and thus can be considered as an extension of it).
 ## Block Diagram 
 <img src="https://raw.githubusercontent.com/Malik-Johnson/Malik-Johnson_EGR304_F26.github.io/aa174f2d4a8645381c1b0298fe5e89ef8434b42f/docs/01-Block-Diagram/malikJohnosnBoxPlotIndForSite.svg"></img>
-
+<img src="https://raw.githubusercontent.com/Malik-Johnson/Malik-Johnson_EGR304_F26.github.io/3b48d7692176dd6995203d482962c9c882641488/docs/01-Block-Diagram/malikJohnosnBoxPlotIndNew.svg"></img>
