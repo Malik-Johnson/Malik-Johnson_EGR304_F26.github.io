@@ -40,6 +40,7 @@ The microcontroller will interface with my system through the use of the GPIO (g
 After the pivot to a fan/DC motor as the actuator, an H-bridge became necessary to control and regulate the power and direction of the motor. Below is pictured the chosen H-bridge device, the FN8100N (12-DIPH-300). It was selected for its wide voltage range (1.8-9V) that fit perfectly within the preexisting board setup and for its availability as a component that did not require untimely shipping delays. Above is an image of the FN8100N, taken directly from its datasheet. 
 
 **Fan Motor**
+
 Unfortunately, due to time constraints, it was not possible to find a select choice of motor that fits our needs precisely; nor is it possible to describe the advanced characteristics of the motor device used as the selected motor came from salvage from a previous (3+ years) project and has no visible trademark, product number, or name. 
 
 **Component Summary Table**
