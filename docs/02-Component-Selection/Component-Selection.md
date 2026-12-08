@@ -31,3 +31,10 @@ title: Component Selection
 **Microcontroller MCC Configuration**
 
 The microcontroller will interface with my system through the use of the GPIO (general-purpose-input/output, used to control the debug LED), ADC (analog-to-digital conversion, used to read from the humidity and temperature sensors), and the I2C system (used to interface with the OLED screen).
+
+**H-Bridge**
+
+<img src="https://raw.githubusercontent.com/Malik-Johnson/Malik-Johnson_EGR304_F26.github.io/refs/heads/main/docs/02-Component-Selection/Screenshot%202026-12-07%20194014.png"></img>
+
+After the pivot to a fan/DC motor as the actuator, an H-bridge became necessary to control and regulate the power and direction of the motor. Below is pictured the chosen H-bridge device, the FN8100N (12-DIPH-300). It was selected for its wide voltage range (1.8-9V) that fit perfectly within the preexisting board setup and for its availability as a component that did not require untimely shipping delays. Above is an image of the FN8100N, taken directly from its datasheet. 
+
