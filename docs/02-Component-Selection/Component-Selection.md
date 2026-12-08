@@ -42,3 +42,11 @@ After the pivot to a fan/DC motor as the actuator, an H-bridge became necessary 
 **Fan Motor**
 Unfortunately, due to time constraints, it was not possible to find a select choice of motor that fits our needs precisely; nor is it possible to describe the advanced characteristics of the motor device used as the selected motor came from salvage from a previous (3+ years) project and has no visible trademark, product number, or name. 
 
+**Component Summary Table**
+
+| Major Non-Passive Component | Role | Product Name/Link |
+|-----------------------------|----------------------------|-------------------------|
+| Linear Voltage Regulator | Provide consistent 5V power to components | [L7812CV](https://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf) |
+| H-Bridge | Provide control mechanisms for the DC motor |[FAN8100N](https://rocelec.widen.net/view/pdf/1pizbjqffm/FAIRS23777-1.pdf?t.download=true&u=5oefqw) |
+| DC Motor| Primary actuator and fan| N/A, scrap found on the floor |
+
